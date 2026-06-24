@@ -1,10 +1,10 @@
-pacman::p_load(dplyr, # Manipulacion datos
-               gginference, # Visualizacion 
-               rempsyc, # Reporte
-               kableExtra, # Tablas
-               broom, # Varios
-               flextable, # nice table
+pacman::p_load(dplyr, 
+               gginference,
+               rempsyc,
+               kableExtra,
+               broom,
+               flextable, 
                rempsyc)
 
-options(scipen = 999) # para desactivar notacion cientifica
-rm(list = ls()) # para limpiar el entorno de trabajo
+options(scipen = 999) 
+rm(list = ls()) 
